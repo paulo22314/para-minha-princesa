@@ -1,0 +1,153 @@
+body {
+  /* Aponta para a sua imagem */
+  background-image: url('fundo.jpg');
+  
+  /* Faz a imagem cobrir a tela inteira sem distorcer */
+  background-size: cover;
+  
+  /* Centraliza a imagem */
+  background-position: center;
+  
+  /* Evita que a imagem fique se repetindo feito um mosaico */
+  background-repeat: no-repeat;
+  
+  /* Mantém o fundo fixo enquanto a página rola (opcional) */
+  background-attachment: fixed;
+  
+  /* Garante que o fundo ocupe toda a altura da tela */
+  min-height: 100vh;
+  margin: 0;
+}
+
+.site-container {
+  display: flex;
+  justify-content: space-between; /* ISSO SEPARA TUDO NAS LATERAIS */
+  align-items: flex-start;
+  padding: 20px;
+  width: 100%;
+}
+
+.coluna-lateral {
+  display: flex;
+  flex-direction: column; /* Empilha as fotos na vertical */
+  gap: 20px;
+  width: 250px; /* Define um tamanho fixo para as laterais */
+}
+
+.conteudo-central {
+  flex: 1; /* O meio "rouba" o espaço que sobrar */
+  text-align: center;
+  color: white;
+  padding: 0 40px;
+}
+
+/* Molduras */
+.moldura-lateral {
+  border: 8px solid black;
+  outline: 4px solid white;
+  box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.6);
+  background: white;
+}
+
+.moldura-lateral img {
+  width: 100%;
+  display: block;
+}
+
+/* Caixa do Player de Música */
+.card-musica {
+  background: rgba(0, 0, 0, 0.85);
+  border: 3px solid #e60000; /* Vermelho Homem-Aranha */
+  box-shadow: 0 0 15px rgba(230, 0, 0, 0.5);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 300px;
+  text-align: center;
+}
+
+.card-musica p {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Botão Bonitão de Play */
+#btnPlay {
+  background-color: #e60000;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px black;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#btnPlay:active {
+  transform: scale(0.95);
+}
+
+/* ==========================================
+   MANTÉM 3 COLUNAS NO CELULAR (Ajustado)
+   ========================================== */
+@media (max-width: 768px) {
+
+  /* Mantém lado a lado, mas reduz o espaço das bordas */
+  .site-container {
+    display: flex;
+    flex-direction: row; /* Força ficar em linha (lado a lado) */
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5px; /* Espaço bem pequeno nas pontas */
+  }
+
+  /* Deixa as colunas de fotos mais fininhas */
+  .coluna-lateral {
+    width: 25%; /* Cada lado pega só 25% da tela */
+    gap: 10px;  /* Espaço menor entre as fotos verticais */
+  }
+
+  /* Reduz o tamanho das molduras para caberem bem */
+  .moldura-lateral {
+    width: 100%;
+    border-width: 3px;  /* Borda preta mais fina */
+    outline-width: 2px; /* Borda branca mais fina */
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.5);
+  }
+
+  /* Ajusta a coluna do MEIO para ter mais espaço */
+  .conteudo-central {
+    width: 48%; /* O meio pega quase metade da tela */
+    padding: 0 5px;
+  }
+
+  /* Reduz os textos para não vazarem */
+  .conteudo-central h1 {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+
+  .conteudo-central p {
+    font-size: 12px;
+  }
+
+  /* Ajusta o card de música no meio */
+  .card-musica {
+    width: 100%;
+    padding: 8px;
+    margin: 15px 0;
+  }
+
+  .card-musica p {
+    font-size: 11px;
+  }
+
+  #btnPlay {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}

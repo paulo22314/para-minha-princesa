@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site-spider-girl</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="site-container">
+
+  <!-- COLUNA ESQUERDA -->
+  <div class="coluna-lateral">
+    <div class="moldura-lateral"><img src="foto-esquerda.jpg"></div>
+    <div class="moldura-lateral"><img src="foto-esquerda-2.jpg"></div>
+  </div>
+
+  <!-- CENTRO -->
+  <main class="conteudo-central">
+    <h1>Para Minha Princesa</h1>
+    <p>Você é meu super-poder! Surpresaaaaaa, minha princesa!
+
+Espero que você goste! Fiz porque você estava merecendo e também porque eu não estava conseguindo te ver muito. Eu queria poder fazer algo ainda melhor para você, minha gatinha, mas esse mínimo eu consigo fazer, e logo, logo vou fazer muito mais, como sempre sonhei!
+
+Eu te amoooo! Obrigado por estar sempre ao meu lado e nunca desistir de mim, independente dos surtos ou de qualquer coisa que aconteça. Até quando a gente briga sem motivo e se desentende, a gente sempre tenta — e você principalmente, meu bem! Obrigado por todo esse seu amor, carinho, lealdade e respeito por mim, lindona.
+
+Eu queria te dizer que mudei meu jeito de pensar ontem por você, igual você fez por mim, meu amor. Desculpa por ter causado toda aquela bagunça ontem! É que, às vezes, para mudar de ideia a gente precisa de um tempinho para pensar e refletir sozinho, como eu tive hoje. Vi que eu estava errado, independente do meu argumento. Peço desculpas; eu vou melhorar e estou muito feliz ao seu lado!
+
+Estou louco para te beijar, brincar com você e ver a Liz! Vocês são os meus amores, minhas princesas! Eu vou estar sempre aqui, nunca vou abandonar você nem nada, meu bem.
+
+Eu te amooooooo, minha gatinha! Espero que você continue me amando e tendo paciência comigo para a gente dar certo e sempre superar tudo juntos! Afinal, eu só quero você como mulher e esposa! Só você e mais nenhuma!
+
+Eu te amoooo, minha branquinha!"</p>
+
+    <!-- O PLAYER VAI AQUI DENTRO, NO MEIO -->
+    <div class="card-musica">
+      <p>🕷️ Aperte aqui para ouvir nossa música: 🎵</p>
+      <audio id="meuAudio" src="nossa-musica.mp3"></audio>
+      <button id="btnPlay" onclick="alternarMusica()">▶ Play</button>
+    </div>
+
+  </main>
+
+  <!-- COLUNA DIREITA -->
+  <div class="coluna-lateral">
+    <div class="moldura-lateral"><img src="foto-direita.jpg"></div>
+    <div class="moldura-lateral"><img src="foto-direita-1.jpg"></div>
+  </div>
+
+</div>
+<script>
+  function alternarMusica() {
+    var audio = document.getElementById("meuAudio");
+    var btn = document.getElementById("btnPlay");
+
+    if (audio.paused) {
+      audio.play();
+      btn.innerHTML = "⏸ Pausar";
+      btn.style.backgroundColor = "#111111"; // Muda a cor quando estiver tocando
+    } else {
+      audio.pause();
+      btn.innerHTML = "▶ Play";
+      btn.style.backgroundColor = "#e60000";
+    }
+  }
+</script>
+</body>
+</html>
